@@ -387,7 +387,7 @@ ISO 25010 definitieert Beveiligbaarheid als: De mate waarin een product of syste
 
 #### Beschikbaarheid XIS-servicedesk
 
-<!-- rm:requirement urn:researchmaster:aorta:as:req:XIS.SVD.e4010 -->
+<!-- rm:requirement urn:researchmaster:aorta:req:XIS.SVD.e4010.2 -->
 
 #### Inrichten XIS-servicedesk
 

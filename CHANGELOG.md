@@ -31,3 +31,84 @@ index c594eaf..b20f965 100644
  
  ### Eisen specifieke gegevensdienst
 ```
+
+## 2026-11-28T19:52:16.299579+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+
+jeroenataiworx · #149
+
+Beschrijving: Eis AORTA AS REQ vervangen door AORTA REQ
+
+Waarom: Refactoring AORTA AS documentatie.
+
+Impact: Leveranciers DVA. Toelichting toegevoegd bij de eis. Dit kan leiden tot aanvullende eisen bij (her) acceptatie.
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+@@ -395,7 +395,7 @@
+ 
+ #### Gebruik Supportal
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:req:XIS.SVD.e4020.1 -->
++<!-- rm:requirement urn:researchmaster:aorta:as:req:XIS.SVD.e4020 -->
+ 
+ ### Eisen specifieke gegevensdienst
+ 
+
+```
+
+## 2026-11-28T19:52:34.107629+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+
+jeroenataiworx · #149
+
+Beschrijving: Eis AORTA AS REQ vervangen door AORTA REQ
+
+Waarom: Refactoring AORTA AS documentatie.
+
+Impact: Leveranciers DVA. Toelichting toegevoegd bij de eis. Dit kan leiden tot aanvullende eisen bij (her) acceptatie.
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+@@ -395,7 +395,7 @@
+ 
+ #### Gebruik Supportal
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:XIS.SVD.e4020 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:XIS.SVD.e4020.1 -->
+ 
+ ### Eisen specifieke gegevensdienst
+ 
+
+```
+
+## 2026-11-30T08:15:23.919131+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+
+jeroenataiworx · #148
+
+Beschrijving: 
+
+Waarom: 
+
+Impact: 
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+@@ -387,7 +387,7 @@
+ 
+ #### Beschikbaarheid XIS-servicedesk
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:XIS.SVD.e4010 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:XIS.SVD.e4010.2 -->
+ 
+ #### Inrichten XIS-servicedesk
+ 
+
+```

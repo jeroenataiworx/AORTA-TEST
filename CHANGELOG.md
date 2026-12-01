@@ -139,3 +139,30 @@ Save-diff
  
 
 ```
+
+## 2026-12-01T09:35:41.266886+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+
+jeroenataiworx · #145
+
+Beschrijving: Geen ieigen eisen ,d us naar EA eise verwezewn
+
+Waarom: geen interne verwijzingen 
+
+Impact: geen
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+@@ -169,7 +169,7 @@
+ 
+ #### Beveiligde opslag
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4010 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4010.2 -->
+ 
+ #### Communicatie met het LSP via een GZN
+ 
+
+```

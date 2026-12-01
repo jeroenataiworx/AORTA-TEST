@@ -169,7 +169,7 @@ Het doel van dit document is om de eisen te beschrijven waaraan moet worden vold
 
 #### Beveiligde opslag
 
-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4010 -->
+<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4010.2 -->
 
 #### Communicatie met het LSP via een GZN
 

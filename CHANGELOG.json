@@ -54,5 +54,19 @@
     "impact": "",
     "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n@@ -387,7 +387,7 @@\n \n #### Beschikbaarheid XIS-servicedesk\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:XIS.SVD.e4010 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:XIS.SVD.e4010.2 -->\n \n #### Inrichten XIS-servicedesk\n \n",
     "diffType": "Save-diff"
+  },
+  {
+    "baseCommit": "c853dcbacc8247f882a81a4d1fc647c80e048679",
+    "package": "AORTA AS",
+    "repository": "jeroenataiworx/AORTA-TEST",
+    "path": "source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md",
+    "author": "jeroenataiworx",
+    "timestamp": "2026-12-01T09:13:11.645024+00:00",
+    "issue": 147,
+    "description": "Eisen workde gelijk getrokken met de catalogus EA",
+    "reason": "Geen lokale eisen in AS",
+    "impact": "geen impact. alleen toelichting.",
+    "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n@@ -219,7 +219,7 @@\n \n #### Hardening\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4065 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4065 -->\n \n #### Toegangslog bijhouden (FHIR)\n \n",
+    "diffType": "Save-diff"
   }
 ]

@@ -112,3 +112,30 @@ Save-diff
  
 
 ```
+
+## 2026-12-01T09:13:11.645024+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+
+jeroenataiworx · #147
+
+Beschrijving: Eisen workde gelijk getrokken met de catalogus EA
+
+Waarom: Geen lokale eisen in AS
+
+Impact: geen impact. alleen toelichting.
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md
+@@ -219,7 +219,7 @@
+ 
+ #### Hardening
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4065 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4065 -->
+ 
+ #### Toegangslog bijhouden (FHIR)
+ 
+
+```

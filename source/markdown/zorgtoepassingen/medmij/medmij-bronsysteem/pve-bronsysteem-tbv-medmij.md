@@ -219,7 +219,7 @@ ISO 25010 definitieert Beveiligbaarheid als: De mate waarin een product of syste
 
 #### Hardening
 
-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4065 -->
+<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4065 -->
 
 #### Toegangslog bijhouden (FHIR)
 

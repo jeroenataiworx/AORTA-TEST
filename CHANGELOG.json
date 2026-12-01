@@ -82,5 +82,19 @@
     "impact": "geen",
     "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-bronsysteem/pve-bronsysteem-tbv-medmij.md\n@@ -169,7 +169,7 @@\n \n #### Beveiligde opslag\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:SYS.BVL.e4010 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:SYS.BVL.e4010.2 -->\n \n #### Communicatie met het LSP via een GZN\n \n",
     "diffType": "Save-diff"
+  },
+  {
+    "baseCommit": "8d30c0f8986ab1f6ab0d28d51c64b5335ade5663",
+    "package": "AORTA AS",
+    "repository": "jeroenataiworx/AORTA-TEST",
+    "path": "source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md",
+    "author": "jeroenataiworx",
+    "timestamp": "2026-12-01T11:21:43.180798+00:00",
+    "issue": 123,
+    "description": "",
+    "reason": "",
+    "impact": "",
+    "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n@@ -247,7 +247,7 @@\n \n ##### Opleveren contactafspraak\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.OPL.e4170 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:GBX.OPL.e4170 -->\n \n ##### Afzonderlijk instellen afscherming per doelgroep\n \n",
+    "diffType": "Save-diff"
   }
 ]

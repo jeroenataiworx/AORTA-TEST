@@ -247,7 +247,7 @@ Inhoudsopgave
 
 ##### Opleveren contactafspraak
 
-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.OPL.e4170 -->
+<!-- rm:requirement urn:researchmaster:aorta:req:GBX.OPL.e4170 -->
 
 ##### Afzonderlijk instellen afscherming per doelgroep
 

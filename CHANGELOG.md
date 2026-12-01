@@ -166,3 +166,30 @@ Save-diff
  
 
 ```
+
+## 2026-12-01T11:21:43.180798+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
+
+jeroenataiworx · #123
+
+Beschrijving: 
+
+Waarom: 
+
+Impact: 
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
+@@ -247,7 +247,7 @@
+ 
+ ##### Opleveren contactafspraak
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.OPL.e4170 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:GBX.OPL.e4170 -->
+ 
+ ##### Afzonderlijk instellen afscherming per doelgroep
+ 
+
+```

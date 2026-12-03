@@ -160,7 +160,7 @@ Inhoudsopgave
 
 ##### Opslaan ontvangen patiëntgegevens
 
-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.STU.e4520 -->
+<!-- rm:requirement urn:researchmaster:aorta:req:GBX.STU.e4520.2 -->
 
 ##### Ontvangen en verwerken van opgestuurde patiëntgegevens
 

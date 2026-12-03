@@ -193,3 +193,30 @@ Save-diff
  
 
 ```
+
+## 2026-12-03T14:24:33.584425+00:00 — source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
+
+jeroenataiworx · #144
+
+Beschrijving: 
+
+Waarom: 
+
+Impact: 
+
+Save-diff
+
+```diff
+--- source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
++++ source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md
+@@ -160,7 +160,7 @@
+ 
+ ##### Opslaan ontvangen patiëntgegevens
+ 
+-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.STU.e4520 -->
++<!-- rm:requirement urn:researchmaster:aorta:req:GBX.STU.e4520.2 -->
+ 
+ ##### Ontvangen en verwerken van opgestuurde patiëntgegevens
+ 
+
+```

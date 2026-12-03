@@ -96,5 +96,19 @@
     "impact": "",
     "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n@@ -247,7 +247,7 @@\n \n ##### Opleveren contactafspraak\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.OPL.e4170 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:GBX.OPL.e4170 -->\n \n ##### Afzonderlijk instellen afscherming per doelgroep\n \n",
     "diffType": "Save-diff"
+  },
+  {
+    "baseCommit": "f9b76c77a16bdf8af00ac28a0fbd7a547055dda7",
+    "package": "AORTA AS",
+    "repository": "jeroenataiworx/AORTA-TEST",
+    "path": "source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md",
+    "author": "jeroenataiworx",
+    "timestamp": "2026-12-03T14:24:33.584425+00:00",
+    "issue": 144,
+    "description": "",
+    "reason": "",
+    "impact": "",
+    "diff": "--- source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n+++ source/markdown/zorgtoepassingen/medmij/medmij-his-t-b-v-open/pve-his-tbv-open.md\n@@ -160,7 +160,7 @@\n \n ##### Opslaan ontvangen patiëntgegevens\n \n-<!-- rm:requirement urn:researchmaster:aorta:as:req:GBX.STU.e4520 -->\n+<!-- rm:requirement urn:researchmaster:aorta:req:GBX.STU.e4520.2 -->\n \n ##### Ontvangen en verwerken van opgestuurde patiëntgegevens\n \n",
+    "diffType": "Save-diff"
   }
 ]
